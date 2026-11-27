@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.Revenue" id="adae3b11-97db-48de-bf88-77d0a08d26e9" configVersion="2e8f1e0c777c454093a9d0640b08e6e700000000">
+			<Metadata name="AccumulationRegister.Revenue.Dimension.Room" id="504175f9-fc6b-4061-9499-b3e29e2440c4"/>
+			<Metadata name="AccumulationRegister.Revenue.Resource.Hours" id="65eb33f8-9d0c-4051-a580-4cf56d69e66d"/>
+			<Metadata name="AccumulationRegister.Revenue.Resource.Amount" id="8aa3a7db-1cb3-4263-8784-d1fc24161062"/>
+			<Metadata name="AccumulationRegister.Revenue.Dimension.Customer" id="8bd82d3f-754d-44b1-b282-89d5520a37f4"/>
+		</Metadata>
+		<Metadata name="Catalog.Customers" id="68b22262-52ec-44a8-9611-e075d894ccae" configVersion="4446cd8b4dcf454281838112a85abffa00000000">
+			<Metadata name="Catalog.Customers.Attribute.Phone" id="8f2b4d26-d4d4-47da-82f5-f44b1e47d5e7"/>
+		</Metadata>
+		<Metadata name="Catalog.Rooms" id="fcd49b14-2603-448d-b302-e921a6167d53" configVersion="f09e0292a3560c429d1be2c6acfb058400000000">
+			<Metadata name="Catalog.Rooms.Attribute.RoomType" id="0dd3bf05-42c3-47d6-a136-d25123f15933"/>
+			<Metadata name="Catalog.Rooms.Attribute.Capacity" id="6f30c7e2-d0f9-4b7c-92e6-6313f07710f8"/>
+			<Metadata name="Catalog.Rooms.Attribute.PricePerHour" id="bf2de143-3536-4b88-a314-8d029d5670a7"/>
+		</Metadata>
+		<Metadata name="CommonModule.Pricing" id="f64923ae-ee02-4de4-8c19-4d944e99b70a" configVersion="49a3bf1357fc7546a893d009fd3e445a00000000"/>
+		<Metadata name="CommonModule.Pricing.Module" id="f64923ae-ee02-4de4-8c19-4d944e99b70a.0" configVersion="5fc23d797f457e4891f46cd45d03d6fa00000000"/>
+		<Metadata name="Configuration.QuanLiPhongHop" id="c6596658-2c18-4158-9ea6-0a579e149aec" configVersion="48e956398c4fa84293ac6486bdb8db7800000000"/>
+		<Metadata name="Document.Booking" id="4910b339-c13c-4a7b-af84-e00f8bcd8fd6" configVersion="08468c72f003d64f89cf7b9d7380c66500000000">
+			<Metadata name="Document.Booking.TabularSection.Rooms.Attribute.Price" id="08042027-a245-45d5-8450-385773da85bd"/>
+			<Metadata name="Document.Booking.TabularSection.Rooms.Attribute.Room" id="1e2be1c9-00b1-4e14-a432-24fc90d10e45"/>
+			<Metadata name="Document.Booking.TabularSection.Rooms.Attribute.Amount" id="20f045e1-34cc-4527-aab7-5d5208a4ca44"/>
+			<Metadata name="Document.Booking.Attribute.Total" id="55eb6a0b-3738-4514-82ee-a6a4b1e391a9"/>
+			<Metadata name="Document.Booking.TabularSection.Rooms" id="5d81bc28-195d-466e-a4cb-88f62cf6a2ba"/>
+			<Metadata name="Document.Booking.Attribute.Customer" id="929446b5-4750-4866-bd33-33b6ec001334"/>
+			<Metadata name="Document.Booking.TabularSection.Rooms.Attribute.Hours" id="9c9b1e58-3c0c-4577-901f-d1f443e2a60e"/>
+			<Metadata name="Document.Booking.TabularSection.Rooms.Attribute.StartTime" id="b202e12f-9dca-4c02-a95c-8f2d39152895"/>
+		</Metadata>
+		<Metadata name="Document.Booking.Form.DocumentForm" id="3290c9b6-fe15-4540-8204-aef1e08ad93f" configVersion="5aa676fe4c8c0543aa5ac5e1f5cc939800000000"/>
+		<Metadata name="Document.Booking.Form.DocumentForm.Form" id="3290c9b6-fe15-4540-8204-aef1e08ad93f.0" configVersion="c837f4d92a1dc44687226284d59f09f500000000"/>
+		<Metadata name="Document.Booking.ObjectModule" id="4910b339-c13c-4a7b-af84-e00f8bcd8fd6.0" configVersion="92b29b5169be3b4d9e5c7a05b65c3af200000000"/>
+		<Metadata name="Enum.RoomTypes" id="f2377d13-a3f5-4994-83a8-323b19261ccb" configVersion="691e64002903d44c9ef996f10f3fa14500000000">
+			<Metadata name="Enum.RoomTypes.EnumValue.Medium" id="78fde03f-1c66-4ba4-a949-ca66d7e78be5"/>
+			<Metadata name="Enum.RoomTypes.EnumValue.Large" id="8b6effc0-3d57-431f-9098-520010334f49"/>
+			<Metadata name="Enum.RoomTypes.EnumValue.Small" id="fa4f3ae7-555e-46a3-b933-7aa84ad6f010"/>
+		</Metadata>
+		<Metadata name="Language.English" id="f6da94b7-1342-4de1-a562-fca7390f74d8" configVersion="f0ca34a483cc5f43abde98135ee20c4d00000000"/>
+		<Metadata name="Report.RevenueByCustomer" id="5de554f6-3906-44d2-9b7f-73936e70e959" configVersion="5d203fe93a189e44a43dfca49fb4035b00000000"/>
+		<Metadata name="Report.RevenueByCustomer.Template.MainDataCompositionSchema" id="4bfb4232-7846-4ec6-8c3b-01f33806883a" configVersion="d6ce8191cf072b47b1999579495bfc5600000000"/>
+		<Metadata name="Report.RevenueByCustomer.Template.MainDataCompositionSchema.Template" id="4bfb4232-7846-4ec6-8c3b-01f33806883a.0" configVersion="dc8e196abdc23d4c8a1bae0fcfba1d5800000000"/>
+		<Metadata name="Report.RevenueByRoom" id="b93bf405-ab57-456b-9e6e-c858e773fd79" configVersion="ebad917e4f48dd4ab1531e6136f82fba00000000"/>
+		<Metadata name="Report.RevenueByRoom.Template.MainDataCompositionSchema" id="ef5c630e-7e19-496f-b645-579da4c3e6cd" configVersion="b75eec10ff5a444ead1db1830533ff3b00000000"/>
+		<Metadata name="Report.RevenueByRoom.Template.MainDataCompositionSchema.Template" id="ef5c630e-7e19-496f-b645-579da4c3e6cd.0" configVersion="e0cb7c44d4cc3645b1bf61124a7ba3aa00000000"/>
+		<Metadata name="Subsystem.PhongHop" id="a0d3e10c-455d-4c66-9352-010f838bc346" configVersion="c041c48f30dbc342a3dfa97f68bf3ff800000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

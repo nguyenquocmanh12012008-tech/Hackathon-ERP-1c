@@ -1,0 +1,5 @@
+*.cf binary
+*.dt binary
+*.mp4 binary
+*.bsl text eol=crlf
+*.xml text eol=crlf
